@@ -1,0 +1,4 @@
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo "Thumbs.db" >> .gitignore  # для Windows
+echo "data/" >> .gitignore       
